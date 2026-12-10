@@ -22,6 +22,7 @@ AUDIO_OUTPUT_DIR = OUTPUTS_DIR / "audio"
 HISTORY_FILE = OUTPUTS_DIR / "history.json"
 
 MODEL_PATH = MODELS_DIR / "music_lstm.keras"
+MODEL_PARTS_DIR = MODELS_DIR / "parts"
 MODEL_METADATA_PATH = MODELS_DIR / "model_metadata.json"
 TRAINING_HISTORY_PATH = MODELS_DIR / "training_history.csv"
 TRAINING_LIVE_STATUS_PATH = MODELS_DIR / "training_status.json"
@@ -70,4 +71,18 @@ def ensure_directories() -> None:
         d.mkdir(parents=True, exist_ok=True)
     for style in STYLES:
         (RAW_DATA_DIR / style).mkdir(parents=True, exist_ok=True)
+
+
+def ensure_model_file() -> Path:
+    """Reassemble models/music_lstm.keras from split chunks when running from a fresh clone."""
+    if MODEL_PATH.exists():
+        return MODEL_PATH
+    if MODEL_PARTS_DIR.exists():
+        parts = sorted(MODEL_PARTS_DIR.glob("music_lstm.keras.part*"))
+        if parts:
+            MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
+            with MODEL_PATH.open("wb") as out_f:
+                for part in parts:
+                    out_f.write(part.read_bytes())
+    return MODEL_PATH
 

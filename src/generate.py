@@ -19,6 +19,7 @@ from src.config import (
     STYLES,
     VOCAB_JSON_PATH,
     ensure_directories,
+    ensure_model_file,
 )
 
 logger = logging.getLogger(__name__)
@@ -38,6 +39,7 @@ _MODEL_CACHE: Dict[str, object] = {"model": None, "mtime": None}
 def _load_model_and_vocab() -> Tuple[object, dict]:
     import keras
 
+    ensure_model_file()
     if not MODEL_PATH.exists():
         raise FileNotFoundError(
             "Trained model not found at models/music_lstm.keras. Please train the model first."

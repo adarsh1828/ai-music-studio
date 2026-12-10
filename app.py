@@ -25,6 +25,7 @@ from src.config import (
     TRAINING_HISTORY_PATH,
     VOCAB_JSON_PATH,
     ensure_directories,
+    ensure_model_file,
 )
 from src.dataset import add_uploaded_midi, list_dataset_files, prepare_sample_dataset
 from src.generate import INSTRUMENT_MAP, generate_music
@@ -33,6 +34,7 @@ from src.preprocess import load_dataset_stats, preprocess_dataset
 from src.train import train_model
 
 ensure_directories()
+ensure_model_file()
 
 st.set_page_config(
     page_title="AI Music Studio",
