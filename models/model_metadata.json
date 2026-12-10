@@ -1,0 +1,23 @@
+{
+  "trained_at": "2026-12-09T19:10:00.316696+00:00",
+  "model_path": "C:\\Users\\Adarsh\\OneDrive\\Desktop\\Ai music\\models\\music_lstm.keras",
+  "vocab_size": 2055,
+  "seq_length": 24,
+  "styles": [
+    "classical",
+    "jazz",
+    "piano"
+  ],
+  "epochs": 20,
+  "completed_epochs": 20,
+  "batch_size": 128,
+  "lstm_units": 160,
+  "learning_rate": 0.002,
+  "train_samples": 15572,
+  "val_samples": 1730,
+  "final_loss": 2.2632,
+  "final_accuracy": 0.4126,
+  "best_val_loss": 4.61872,
+  "final_val_accuracy": 0.30289,
+  "training_seconds": 424.86
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "track_id": "ai_jazz_20261209_191905",
+    "style": "jazz",
+    "style_display": "Jazz",
+    "length_events": 120,
+    "temperature": 0.85,
+    "bpm": 128,
+    "instrument": "Grand Piano",
+    "midi_path": "outputs/midi/ai_jazz_20261209_191905.mid",
+    "notes_rendered": 182,
+    "total_beats": 40.0,
+    "duration_seconds": 18.75,
+    "created_at": "2026-12-09T19:19:06.500127+00:00",
+    "wav_path": "outputs/audio/ai_jazz_20261209_191905.wav",
+    "mp3_path": null,
+    "synth_engine": "Built-in Polyphonic Synth"
+  }
+]

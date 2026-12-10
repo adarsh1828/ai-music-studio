@@ -1,0 +1,198 @@
+[
+  {
+    "style": "classical",
+    "filename": "bach_bwv1_6.mid",
+    "title": "J.S. Bach - Chorale BWV 1.6",
+    "source": "music21.corpus (bach/bwv1.6.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv10_7.mid",
+    "title": "J.S. Bach - Chorale BWV 10.7",
+    "source": "music21.corpus (bach/bwv10.7.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv101_7.mid",
+    "title": "J.S. Bach - Chorale BWV 101.7",
+    "source": "music21.corpus (bach/bwv101.7.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv102_7.mid",
+    "title": "J.S. Bach - Chorale BWV 102.7",
+    "source": "music21.corpus (bach/bwv102.7.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv103_6.mid",
+    "title": "J.S. Bach - Chorale BWV 103.6",
+    "source": "music21.corpus (bach/bwv103.6.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv104_6.mid",
+    "title": "J.S. Bach - Chorale BWV 104.6",
+    "source": "music21.corpus (bach/bwv104.6.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv108_6.mid",
+    "title": "J.S. Bach - Chorale BWV 108.6",
+    "source": "music21.corpus (bach/bwv108.6.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "bach_bwv11_6.mid",
+    "title": "J.S. Bach - Chorale BWV 11.6",
+    "source": "music21.corpus (bach/bwv11.6.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "mozart_k155_mvt1.mid",
+    "title": "W.A. Mozart - String Quartet K.155 Mvt. 1",
+    "source": "music21.corpus (mozart/k155/movement1.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "mozart_k156_mvt1.mid",
+    "title": "W.A. Mozart - String Quartet K.156 Mvt. 1",
+    "source": "music21.corpus (mozart/k156/movement1.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "corelli_op3_no1_grave.mid",
+    "title": "A. Corelli - Trio Sonata Op.3 No.1 Grave",
+    "source": "music21.corpus (corelli/opus3no1/1grave.xml)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "classical",
+    "filename": "handel_lascia_chio_pianga.mid",
+    "title": "G.F. Handel - Lascia ch'io pianga",
+    "source": "music21.corpus (handel/rinaldo/Lascia_chio_pianga.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "mozart_k545_sonata.mid",
+    "title": "W.A. Mozart - Piano Sonata K.545 Exposition",
+    "source": "music21.corpus (mozart/k545/movement1_exposition.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "clara_schumann_polonaise_1.mid",
+    "title": "Clara Schumann - Polonaise Op.1 No.1",
+    "source": "music21.corpus (schumann_clara/polonaise_op1n1.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "clara_schumann_polonaise_2.mid",
+    "title": "Clara Schumann - Polonaise Op.1 No.2",
+    "source": "music21.corpus (schumann_clara/polonaise_op1n2.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "clara_schumann_polonaise_3.mid",
+    "title": "Clara Schumann - Polonaise Op.1 No.3",
+    "source": "music21.corpus (schumann_clara/polonaise_op1n3.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "clara_schumann_polonaise_4.mid",
+    "title": "Clara Schumann - Polonaise Op.1 No.4",
+    "source": "music21.corpus (schumann_clara/polonaise_op1n4.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "robert_schumann_op48_no2.mid",
+    "title": "Robert Schumann - Dichterliebe Op.48 No.2",
+    "source": "music21.corpus (schumann_robert/opus48no2.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "cpe_bach_solfeggietto_h186.mid",
+    "title": "C.P.E. Bach - Keyboard Piece H.186",
+    "source": "music21.corpus (cpebach/h186.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "piano",
+    "filename": "schubert_der_lindenbaum.mid",
+    "title": "F. Schubert - Der Lindenbaum (Arr.)",
+    "source": "music21.corpus (schubert/Lindenbaum.xml)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "jazz",
+    "filename": "scott_joplin_maple_leaf_rag.mid",
+    "title": "Scott Joplin - Maple Leaf Rag",
+    "source": "music21.corpus (joplin/maple_leaf_rag.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "jazz",
+    "filename": "irving_berlin_alexanders_ragtime.mid",
+    "title": "Irving Berlin - Alexander's Ragtime Band",
+    "source": "music21.corpus (leadSheet/berlinAlexandersRagtime.mxl)",
+    "license": "Public Domain musical work / music21 BSD-3 corpus"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_blues_f_swing.mid",
+    "title": "F Jazz Blues Swing",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_ii_v_i_c_major.mid",
+    "title": "C Major ii-V-I Swing",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_minor_swing_dm.mid",
+    "title": "D Minor Jazz Swing",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_blues_bb_bebop.mid",
+    "title": "Bb Bebop Turnaround",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_modal_dorian_groove.mid",
+    "title": "D Dorian Modal Jazz",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  },
+  {
+    "style": "jazz",
+    "filename": "jazz_bossa_nova_eb.mid",
+    "title": "Eb Bossa Nova Jazz",
+    "source": "AI Music Studio Curated CC0 Jazz Etude",
+    "license": "CC0-1.0 (Public Domain Dedication)"
+  }
+]
